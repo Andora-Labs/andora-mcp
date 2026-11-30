@@ -9,6 +9,7 @@
   "plugins": [
     {
       "name": "andora",
+      "displayName": "Andora",
       "source": "./plugin",
       "description": "Work with your Android phones through the Andora desktop app: apps, files, screenshots, screen recording, logs, benchmarks, and controlling the phone."
     }

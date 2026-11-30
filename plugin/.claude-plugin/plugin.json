@@ -1,7 +1,8 @@
 {
   "name": "andora",
   "displayName": "Andora",
-  "version": "1.0.0",
+  "icon": "./.claude-plugin/icon.png",
+  "version": "1.0.1",
   "description": "Work with your Android phones through the Andora desktop app: apps, files, screenshots, screen recording, logs, benchmarks, and controlling the phone.",
   "author": {
     "name": "Andora Labs",
