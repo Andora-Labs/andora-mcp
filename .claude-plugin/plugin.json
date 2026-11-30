@@ -1,0 +1,19 @@
+{
+  "name": "andora",
+  "displayName": "Andora",
+  "version": "1.0.0",
+  "description": "Work with your Android phones through the Andora desktop app: apps, files, screenshots, screen recording, logs, benchmarks, and controlling the phone.",
+  "author": {
+    "name": "Andora Labs",
+    "email": "support@getandora.in",
+    "url": "https://getandora.in"
+  },
+  "homepage": "https://getandora.in",
+  "repository": "https://github.com/Andora-Labs/andora-mcp",
+  "license": "MIT",
+  "keywords": ["android", "adb", "phone", "apk", "screenshot", "screen-recording", "windows"],
+  "documentationUrl": "https://getandora.in/docs",
+  "supportUrl": "https://getandora.in/support",
+  "privacyPolicyUrl": "https://getandora.in/privacy",
+  "termsOfServiceUrl": "https://getandora.in/terms"
+}

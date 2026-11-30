@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "in.getandora/andora",
+  "title": "Andora",
+  "description": "Use Android phones from AI assistants through the Andora Windows app: apps, files, screen, logs.",
+  "repository": { "url": "https://github.com/Andora-Labs/andora-mcp", "source": "github" },
+  "websiteUrl": "https://getandora.in",
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "andora-mcp",
+      "version": "1.0.0",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}

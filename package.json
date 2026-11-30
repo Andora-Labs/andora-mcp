@@ -1,0 +1,23 @@
+{
+  "name": "andora-mcp",
+  "version": "1.0.0",
+  "description": "Use your Android phones from AI assistants through the Andora desktop app (Windows).",
+  "mcpName": "in.getandora/andora",
+  "bin": {
+    "andora-mcp": "server/andora-mcp.js"
+  },
+  "main": "server/andora-mcp.js",
+  "files": ["server/andora-mcp.js", "README.md", "LICENSE"],
+  "engines": {
+    "node": ">=18"
+  },
+  "os": ["win32"],
+  "scripts": {
+    "test": "node test/connector-test.js"
+  },
+  "keywords": ["mcp", "android", "adb", "andora", "claude", "phone"],
+  "homepage": "https://getandora.in",
+  "repository": { "type": "git", "url": "git+https://github.com/Andora-Labs/andora-mcp.git" },
+  "author": "Andora Labs <support@getandora.in> (https://getandora.in)",
+  "license": "MIT"
+}

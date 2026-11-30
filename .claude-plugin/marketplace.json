@@ -1,0 +1,16 @@
+{
+  "name": "andora",
+  "description": "The Andora plugin: use your Android phones from Claude through the Andora desktop app.",
+  "owner": {
+    "name": "Andora Labs",
+    "email": "support@getandora.in",
+    "url": "https://getandora.in"
+  },
+  "plugins": [
+    {
+      "name": "andora",
+      "source": "./",
+      "description": "Work with your Android phones through the Andora desktop app: apps, files, screenshots, screen recording, logs, benchmarks, and controlling the phone."
+    }
+  ]
+}
