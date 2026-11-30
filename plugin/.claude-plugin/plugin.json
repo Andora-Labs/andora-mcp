@@ -2,7 +2,7 @@
   "name": "andora",
   "displayName": "Andora",
   "icon": "./.claude-plugin/icon.png",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Work with your Android phones through the Andora desktop app: apps, files, screenshots, screen recording, logs, benchmarks, and controlling the phone.",
   "author": {
     "name": "Andora Labs",
@@ -26,7 +26,7 @@
   "privacyPolicyUrl": "https://getandora.in/privacy",
   "termsOfServiceUrl": "https://getandora.in/terms",
   "mcpServers": {
-    "andora": {
+    "Andora": {
       "command": "node",
       "args": [
         "${CLAUDE_PLUGIN_ROOT}/server/andora-mcp.js"
