@@ -180,6 +180,14 @@ async function main() {
     a.server.close()
   }
 
+  console.log('== the plugin ships the same connector ==')
+  {
+    const npmCopy = fs.readFileSync(CONNECTOR, 'utf8').replace(/^#![^\n]*\n/, '')
+    const pluginCopy = fs.readFileSync(path.join(__dirname, '..', 'plugin', 'server', 'andora-mcp.js'), 'utf8')
+    check('plugin/server/andora-mcp.js is the npm connector without its #! line', pluginCopy === npmCopy)
+    check('the plugin copy has no #! line (the directory refuses one)', !pluginCopy.startsWith('#!'))
+  }
+
   console.log(`\n${pass} passed, ${fail} failed`)
   if (pass + fail < 18) { console.log(`FAIL  only ${pass + fail} checks ran`); process.exit(1) }
   process.exit(fail ? 1 : 0)

@@ -22,8 +22,7 @@ screenshots. The assistant tells you when a tool needs Pro.
 **Claude Code**
 
 ```
-/plugin marketplace add Andora-Labs/andora-mcp
-/plugin install andora@andora
+/plugin install andora --marketplace Andora-Labs/andora-mcp
 ```
 
 **Cursor, VS Code, Claude Desktop and other MCP clients**: add a stdio server that runs
@@ -57,6 +56,13 @@ controlling the phone (read what is on screen, tap, swipe, type, press keys, ope
   [privacy policy](https://getandora.in/privacy).
 
 The phone work itself happens inside the Andora app, which is not part of this repository.
+
+## This repository
+
+- `plugin/`: the Claude plugin (what Claude Code and the Claude directory install).
+- `server/andora-mcp.js`: the connector, published to npm as `andora-mcp`. The plugin carries the same
+  file without its `#!` line; the test checks they match.
+- `server.json`: the MCP Registry entry, `in.getandora/andora`.
 
 ## Support
 

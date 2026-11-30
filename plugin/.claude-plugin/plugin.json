@@ -11,9 +11,25 @@
   "homepage": "https://getandora.in",
   "repository": "https://github.com/Andora-Labs/andora-mcp",
   "license": "MIT",
-  "keywords": ["android", "adb", "phone", "apk", "screenshot", "screen-recording", "windows"],
+  "keywords": [
+    "android",
+    "adb",
+    "phone",
+    "apk",
+    "screenshot",
+    "screen-recording",
+    "windows"
+  ],
   "documentationUrl": "https://getandora.in/docs",
   "supportUrl": "https://getandora.in/support",
   "privacyPolicyUrl": "https://getandora.in/privacy",
-  "termsOfServiceUrl": "https://getandora.in/terms"
+  "termsOfServiceUrl": "https://getandora.in/terms",
+  "mcpServers": {
+    "andora": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/server/andora-mcp.js"
+      ]
+    }
+  }
 }
